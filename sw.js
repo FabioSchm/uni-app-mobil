@@ -1,6 +1,6 @@
-// Service Worker der Uni App (erzeugt beim Bauen, Version mxexz119)
-const CACHE = 'uni-app-mxexz119';
-const KERN = ["./","./index.html","./manifest.webmanifest","./assets/index-BT8xc_kE.css","./assets/index-BAI3J0Hg.js"];
+// Service Worker der Uni App (erzeugt beim Bauen, Version mxey9y4q)
+const CACHE = 'uni-app-mxey9y4q';
+const KERN = ["./","./index.html","./manifest.webmanifest","./assets/index-BT8xc_kE.css","./assets/index-C1yQ46ah.js"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(KERN)).then(() => self.skipWaiting()));
 });
